@@ -1,0 +1,10 @@
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+.env
+.vscode/
+.DS_Store
+.idea/
+venv/
+env/
+*.log
